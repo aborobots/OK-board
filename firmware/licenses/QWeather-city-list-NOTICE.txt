@@ -1,0 +1,7 @@
+City coordinates: QWeather published LocationList (not GeoAPI results).
+https://github.com/qwd/LocationList
+https://dev.qweather.com/docs/resource/location-list/
+China-City-List v202506200; downloaded 2026-11-21; 3577 records.
+Original CSV SHA256: 95bdaeef4f273feb03d706a066526c61b9e2aee599b1b79c1b54aafc2279b8be
+TSV is a mechanical subset: name, administrative region, English name, latitude, longitude.
+List may be out of date; users may enter coordinates for other locations.

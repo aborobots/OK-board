@@ -1,0 +1,3 @@
+OK board Music Clock Digits, modified rasterized subset of Noto Sans SC. SIL Open Font License1.1.
+Source font not redistributed. 64px time, 24px date/weekday, weight500, 4bpp.
+Original font SHA256: 763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a

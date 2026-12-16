@@ -1,0 +1,34 @@
+Behaviour reference for OK board 23.1.0
+
+ASCII Cyber Aquarium by PanXingcheng
+https://github.com/PanXingcheng01/cyber-aquarium
+https://github.com/PanXingcheng01/cyber-aquarium/releases
+Reviewed 2026-11-30: per-fish fullness, appetite, slower offline decay and
+individual status inspection. OK board uses its own C implementation, existing
+fish artwork, sound response, backgrounds, virtual coins and coral shop. The
+Electron app, fonts, executables and image assets are not bundled or executed.
+The video supplied by the user is a visual reference only, not shipped artwork.
+
+Upstream license (retained for attribution):
+
+MIT License
+
+Copyright (c) 2026 PanXingcheng
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

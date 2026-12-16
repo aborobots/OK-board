@@ -1,0 +1,5 @@
+OK board Agent Bitmap, modified raster subset, SIL OFL 1.1.
+Derived from Noto Sans SC. Original font not redistributed.
+© 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.
+Original font SHA256: 763146584cf0710223441356b4395e279021b0806c196614377a7a0174ae074a
+55 glyphs x 2 atlases; 36px/650 and 18px/500, 4bpp.

@@ -1,0 +1,502 @@
+[
+  {
+    "theme": 0,
+    "digit": 0,
+    "file": "assets\\clock\\0\\0.jpg",
+    "sha256": "1e53852cd8770a2544206b87af138b7772eb2c5de64bafd529264854c7e95670",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 1,
+    "file": "assets\\clock\\0\\1.jpg",
+    "sha256": "349b607bf3e7c67cc5b5a3a9c83ba39ee97dc25cc74b44fd6810744f5737c2a3",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 2,
+    "file": "assets\\clock\\0\\2.jpg",
+    "sha256": "0c100eb121c0aaafef05808bf580d43bb326c6cd838bed0a9dd007506b4603aa",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 3,
+    "file": "assets\\clock\\0\\3.jpg",
+    "sha256": "404992e1baa52e5d76fb4ecbbcdc50aa7fe37f4d16738d7f232b629480d86daf",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 4,
+    "file": "assets\\clock\\0\\4.jpg",
+    "sha256": "86456e344158dabf2427166027c60e65baafd688c56968371614dd31e86b955d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 5,
+    "file": "assets\\clock\\0\\5.jpg",
+    "sha256": "a0655f94b1fe0e7b148bf398ff879452599687b4e09990e650a2d99f6fa7d2e1",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 6,
+    "file": "assets\\clock\\0\\6.jpg",
+    "sha256": "bc3dc9451ee1ec2cce480b9808672068b8d80d1e5633d799f85c86e93c9e341d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 7,
+    "file": "assets\\clock\\0\\7.jpg",
+    "sha256": "faa1fec52e8d17a79081c0082064a3c59faf013aad59b60655309646931d34f8",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 8,
+    "file": "assets\\clock\\0\\8.jpg",
+    "sha256": "f57d501b456fedf478b61b465696abdbd60dc26d240231a5f26b2e4997951de4",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 0,
+    "digit": 9,
+    "file": "assets\\clock\\0\\9.jpg",
+    "sha256": "5ac6410e57febe0f153c01b36ba46db5d92fdfb66b16f194104bbc3f82f7d1d3",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 0,
+    "file": "assets\\clock\\1\\0.jpg",
+    "sha256": "dd58c10f30948ac449524e22bc06a643441abced60b6c7e4d107f895981579eb",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 1,
+    "file": "assets\\clock\\1\\1.jpg",
+    "sha256": "9c8b10a5470a2e7a2ec75db0d234da0f9308cab1b92851e8a9c55a720b8b5db5",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 2,
+    "file": "assets\\clock\\1\\2.jpg",
+    "sha256": "0d7483bd9307242c47fa57a0036f1d27f0d4d52aa62ee2b9cc9446a003f0de27",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 3,
+    "file": "assets\\clock\\1\\3.jpg",
+    "sha256": "9c0a064f8f3bd9729083552018f3ad7dca8fbca2fdbed49477db272697473ebf",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 4,
+    "file": "assets\\clock\\1\\4.jpg",
+    "sha256": "c4711a76056f978a98d05c92937ddec542adca5403e5f2052bbf444deb6da99f",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 5,
+    "file": "assets\\clock\\1\\5.jpg",
+    "sha256": "c19168188d605a5dc94581049ef122d60906fff7a7566611e519c34a07c69051",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 6,
+    "file": "assets\\clock\\1\\6.jpg",
+    "sha256": "33ebbfc5d578430ecd5e74aeadce246dcd93ab5a2d22a064816268a0fabdd0d3",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 7,
+    "file": "assets\\clock\\1\\7.jpg",
+    "sha256": "f68e797ff21d0d0de5e71d0415a5acc7a02b70830a5e5d1bf0485ae67a0f2c22",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 8,
+    "file": "assets\\clock\\1\\8.jpg",
+    "sha256": "f47d88c48f5735c5eef8d4685ab495a4a87e076bf6642dfe4d38c585eb553784",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 1,
+    "digit": 9,
+    "file": "assets\\clock\\1\\9.jpg",
+    "sha256": "321f3b117d9dda536fe4f4b50bce688eec0a525679ae0dc23bb37e6798136233",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 0,
+    "file": "assets\\clock\\2\\0.jpg",
+    "sha256": "0dafb91eeb46368173519f48cd0bc653a89f484c65db81f65ac0622102b3c5ce",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 1,
+    "file": "assets\\clock\\2\\1.jpg",
+    "sha256": "242e24d5e7eb2a749b5007600bc2ac0aab6058e1bff578f2a16830eea6999c2f",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 2,
+    "file": "assets\\clock\\2\\2.jpg",
+    "sha256": "b69fa2be46ca2b1c324f57ea9577cb34df01faf346550304f33920ce1bbc801d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 3,
+    "file": "assets\\clock\\2\\3.jpg",
+    "sha256": "cecadf348cd10cd12a62868f3b2d4b76823fa45d83f4682d2a6370227d99b585",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 4,
+    "file": "assets\\clock\\2\\4.jpg",
+    "sha256": "ff4e57157f15ea73476bc2c03a2fe1542e0ed455a64a8653d28955b37459e06d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 5,
+    "file": "assets\\clock\\2\\5.jpg",
+    "sha256": "c4c2047ef49d25adb965e2e98828558c2a180547013175eb9361967188d257ef",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 6,
+    "file": "assets\\clock\\2\\6.jpg",
+    "sha256": "65768a981f7f0266b21e84769af6d666b925ca229750770799026be4d140d8c5",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 7,
+    "file": "assets\\clock\\2\\7.jpg",
+    "sha256": "d2b8c4cd122428f897aa870b61bba06abbbb5feab411adb8d504a3774ac1fa7c",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 8,
+    "file": "assets\\clock\\2\\8.jpg",
+    "sha256": "ce43638b68a6766f71626ecfefea57d0164b55d9a5118332d7abc4d2e808f83b",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 2,
+    "digit": 9,
+    "file": "assets\\clock\\2\\9.jpg",
+    "sha256": "979367596fbb1921daebc6188c531eee2bfc07d9bcc39ad6995855a5ee5bc07d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 0,
+    "file": "assets\\clock\\3\\0.jpg",
+    "sha256": "a3550976f18ec380ec286d359b68779d999f3c2d3ffc24cc53722dff609adcd4",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 1,
+    "file": "assets\\clock\\3\\1.jpg",
+    "sha256": "91309fdec3a0eebe4d9e702069172b76dd7a5da72c3be524c78596dd8a74a4d7",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 2,
+    "file": "assets\\clock\\3\\2.jpg",
+    "sha256": "e4d66fb30aa0e7d07d251908035ea75c3ae2449261caeb24cb4b391933123bf3",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 3,
+    "file": "assets\\clock\\3\\3.jpg",
+    "sha256": "115213376540f43b3341aef8028117b7e8b9c13854e17d107c324ae89a6fafef",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 4,
+    "file": "assets\\clock\\3\\4.jpg",
+    "sha256": "c0fb2968da0581cbabeeeaad09cf74f8de078ab49d62907592f5f24aab99c670",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 5,
+    "file": "assets\\clock\\3\\5.jpg",
+    "sha256": "0be0692c794039b3700a12818126653d1df9460d9716bdae4258579cc000e6d2",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 6,
+    "file": "assets\\clock\\3\\6.jpg",
+    "sha256": "ea7ea4e22bc8660bd9a1c3ee8e7093130f26706d40fcb03a2e25465eb2b7b94d",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 7,
+    "file": "assets\\clock\\3\\7.jpg",
+    "sha256": "dd202ea52388e4a00ccf7aee5a694dddfe0c12beb3ab5c3028a4041c1cd827af",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 8,
+    "file": "assets\\clock\\3\\8.jpg",
+    "sha256": "79de12ebea3ac3626995e29163b19c6ebbae55513d67895bc4b8bb679a60cb0a",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 3,
+    "digit": 9,
+    "file": "assets\\clock\\3\\9.jpg",
+    "sha256": "71950b2aac45e0120b5baca40d394671daa4995db4700186cac7b4bbaded1f2e",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 0,
+    "file": "assets\\clock\\4\\0.jpg",
+    "sha256": "9407e147eea053130794121380a9e5149e517454624fe5aaf3378af1a6eb2234",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 1,
+    "file": "assets\\clock\\4\\1.jpg",
+    "sha256": "47981a38a4377c1a1adb5cf2f54e13ff0aea064d7d2b57cb37a3940c2e69d29e",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 2,
+    "file": "assets\\clock\\4\\2.jpg",
+    "sha256": "9189040374ad3790919fbead2a92fc2757a5c71e9cf1d4375318b6b3fc5724ee",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 3,
+    "file": "assets\\clock\\4\\3.jpg",
+    "sha256": "e37f1eff2d0c7ba9f659c2a960ee752633eda08b04716cea02cfe49ad80a2a17",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 4,
+    "file": "assets\\clock\\4\\4.jpg",
+    "sha256": "a41735e03bfd1db7e71173f44dd0464df9fd79307fa2a247913e4ab6314993fc",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 5,
+    "file": "assets\\clock\\4\\5.jpg",
+    "sha256": "1428f98aa46eee71fcc3cb0f2e7a3a1119f3cbc3f7578226c1071fa1e3ff18d5",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 6,
+    "file": "assets\\clock\\4\\6.jpg",
+    "sha256": "8775864a85a59db1926d30e70df6b497904ee620a305b70dfb557fa217220a08",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 7,
+    "file": "assets\\clock\\4\\7.jpg",
+    "sha256": "94d28ead8b9c2d976e9a16aa125c945f300fe40c6128107bd0b3db56f30ad6a3",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 8,
+    "file": "assets\\clock\\4\\8.jpg",
+    "sha256": "96a74a4d0d8ed1654fbe6dde2ce4ff47a3c2ad24c5e9fdb4178b4e76aae96438",
+    "size": [
+      135,
+      240
+    ]
+  },
+  {
+    "theme": 4,
+    "digit": 9,
+    "file": "assets\\clock\\4\\9.jpg",
+    "sha256": "b4404cdca693eab695ed3e24e4b7028938bc755af39692b42d36cbff60490dbc",
+    "size": [
+      135,
+      240
+    ]
+  }
+]

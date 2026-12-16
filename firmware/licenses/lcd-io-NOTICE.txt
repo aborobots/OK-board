@@ -1,0 +1,6 @@
+main/wb_lcd_io.c uses transaction sequencing derived from ESP-IDF v5.5.2
+components/esp_lcd/spi/esp_lcd_panel_io_spi.c.
+Copyright 2021-2025 Espressif Systems (Shanghai) CO LTD.
+Original license: Apache License, Version 2.0 (esp-idf-Apache-2.0.txt).
+Changes for OK board: limited write-only 8-bit SPI interface, fixed internal DMA
+staging, explicit synchronous drain and error quarantine, project-local factory.

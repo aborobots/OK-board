@@ -1,0 +1,13 @@
+dependencies:
+  ## Required IDF version
+  idf:
+    version: '>=4.1.0'
+  lvgl/lvgl:
+    version: 8.4.*
+    public: true
+  espressif/esp_lcd_axs15231b:
+    version: 2.1.*
+    public: true
+  espressif/qrcode: ^0.1.0
+  espressif/esp_tinyusb: 2.4.0
+  espressif/esp_audio_codec: 2.5.0
